@@ -66,4 +66,4 @@ for table in load_order:
 
 with engine.begin() as conn:
     conn.execute(text("SET FOREIGN_KEY_CHECKS=1;"))
-print("✅ All tables loaded successfully.")
+print("All tables loaded successfully.")
